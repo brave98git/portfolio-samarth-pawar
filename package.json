@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://brave98git.github.io/portfolio-samarth-pawar",
+  "homepage": "https://samarthpawar.com",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

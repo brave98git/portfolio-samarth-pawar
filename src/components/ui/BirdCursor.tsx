@@ -122,7 +122,7 @@ const BirdCursor = () => {
 
     return (
         <motion.div
-            className={`fixed top-0 left-0 w-24 h-24 z-[9999] pointer-events-none transition-all ${
+            className={`fixed top-0 left-0 w-9 h-9 md:w-12 md:h-12 z-[9999] pointer-events-none transition-all ${
                 isLight
                     ? "drop-shadow-[0_6px_14px_rgba(0,0,0,0.3)]"
                     : "drop-shadow-[0_0_15px_rgba(255,255,255,0.6)]"
